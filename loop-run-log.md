@@ -41,3 +41,4 @@ Append one entry per run. Prune entries older than 30 days.
 {"run_id":"2026-12-17T14:50:08Z","pattern":"daily-triage","duration_s":11,"items_found":2,"actions_taken":1,"escalations":1,"tokens_estimate":52000,"readiness_score":100,"outcome":"escalated","workflow_run":"50080360602"}
 {"run_id":"2026-12-18T14:38:22Z","pattern":"daily-triage","duration_s":8,"items_found":1,"actions_taken":1,"escalations":0,"tokens_estimate":52000,"readiness_score":100,"outcome":"report-only","workflow_run":"50317390397"}
 {"run_id":"2026-12-21T17:29:48Z","pattern":"daily-triage","duration_s":7,"items_found":2,"actions_taken":1,"escalations":1,"tokens_estimate":52000,"readiness_score":100,"outcome":"escalated","workflow_run":"50858333956"}
+{"run_id":"2026-12-22T15:30:17Z","pattern":"daily-triage","duration_s":6,"items_found":2,"actions_taken":1,"escalations":1,"tokens_estimate":52000,"readiness_score":100,"outcome":"escalated","workflow_run":"51096366360"}
