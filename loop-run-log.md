@@ -21,9 +21,6 @@ Append one entry per run. Prune entries older than 30 days.
 
 <!-- Loop appends below this line -->
 
-{"run_id":"2026-11-25T18:21:58Z","pattern":"daily-triage","duration_s":7,"items_found":2,"actions_taken":1,"escalations":1,"tokens_estimate":52000,"readiness_score":100,"outcome":"escalated","workflow_run":"45674355466"}
-{"run_id":"2026-11-26T18:03:32Z","pattern":"daily-triage","duration_s":5,"items_found":2,"actions_taken":1,"escalations":1,"tokens_estimate":52000,"readiness_score":100,"outcome":"escalated","workflow_run":"45872822304"}
-{"run_id":"2026-11-27T17:47:35Z","pattern":"daily-triage","duration_s":9,"items_found":2,"actions_taken":1,"escalations":1,"tokens_estimate":52000,"readiness_score":100,"outcome":"escalated","workflow_run":"46044548550"}
 {"run_id":"2026-11-30T20:44:43Z","pattern":"daily-triage","duration_s":5,"items_found":2,"actions_taken":1,"escalations":1,"tokens_estimate":52000,"readiness_score":100,"outcome":"escalated","workflow_run":"46509334283"}
 {"run_id":"2026-12-02T05:19:41Z","pattern":"daily-triage","duration_s":9,"items_found":2,"actions_taken":1,"escalations":1,"tokens_estimate":52000,"readiness_score":100,"outcome":"escalated","workflow_run":"46816258516"}
 {"run_id":"2026-12-03T09:44:31Z","pattern":"daily-triage","duration_s":5,"items_found":2,"actions_taken":1,"escalations":1,"tokens_estimate":52000,"readiness_score":100,"outcome":"escalated","workflow_run":"47079001817"}
@@ -43,3 +40,4 @@ Append one entry per run. Prune entries older than 30 days.
 {"run_id":"2026-12-23T15:27:49Z","pattern":"daily-triage","duration_s":13,"items_found":2,"actions_taken":1,"escalations":1,"tokens_estimate":52000,"readiness_score":100,"outcome":"escalated","workflow_run":"51368735464"}
 {"run_id":"2026-12-24T15:21:40Z","pattern":"daily-triage","duration_s":7,"items_found":2,"actions_taken":1,"escalations":1,"tokens_estimate":52000,"readiness_score":100,"outcome":"escalated","workflow_run":"51613683242"}
 {"run_id":"2026-12-25T15:25:47Z","pattern":"daily-triage","duration_s":6,"items_found":2,"actions_taken":1,"escalations":1,"tokens_estimate":52000,"readiness_score":100,"outcome":"escalated","workflow_run":"51806812207"}
+{"run_id":"2026-12-28T18:27:23Z","pattern":"daily-triage","duration_s":6,"items_found":2,"actions_taken":1,"escalations":1,"tokens_estimate":52000,"readiness_score":100,"outcome":"escalated","workflow_run":"52358015285"}
